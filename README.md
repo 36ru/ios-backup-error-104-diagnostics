@@ -1,6 +1,6 @@
 # iOS Backup Error 104 Diagnostics
 
-[![CI](https://github.com/36ru/ios-backup-error-104-diagnostics/actions/workflows/ci.yml/badge.svg)](https://github.com/36ru/ios-backup-error-104-diagnostics/actions/workflows/ci.yml)
+[![CI](https://github.com/36ru/ios-backup-error-104-diagnostics/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/36ru/ios-backup-error-104-diagnostics/actions/workflows/ci.yml)
 
 English | [Русский](README.ru.md)
 
