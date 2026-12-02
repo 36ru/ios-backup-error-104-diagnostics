@@ -1,0 +1,43 @@
+--- a/tools/idevicebackup2.c
++++ b/tools/idevicebackup2.c
+@@ -1040,7 +1040,12 @@
+ 			bname = NULL;
+ 		}
+ 
+-		bname = string_build_path(backup_dir, fname, NULL);
++		fprintf(stderr,
++            "\n[FILE_BEGIN] source=%s destination=%s\n",
++            dname, fname);
++        fflush(stderr);
++
++        bname = string_build_path(backup_dir, fname, NULL);
+ 
+ 		if (fname != NULL) {
+ 			free(fname);
+@@ -1120,12 +1125,25 @@
+ 			break;
+ 		}
+ 
+-		/* check if an error message was received */
++		fprintf(stderr,
++            "\n[FILE_END] source=%s destination=%s code=0x%02x last_code=0x%02x\n",
++            dname, bname,
++            (unsigned char)code,
++            (unsigned char)last_code);
++        fflush(stderr);
++
++        /* check if an error message was received */
+ 		if (code == CODE_ERROR_REMOTE) {
+ 			/* error message */
+ 			char *msg = (char*)malloc(nlen);
+ 			mobilebackup2_receive_raw(mobilebackup2, msg, nlen-1, &r);
+ 			msg[r] = 0;
++
++            fprintf(stderr,
++                "\n[REMOTE_MESSAGE] source=%s destination=%s last_code=0x%02x message=%s\n",
++                dname, bname,
++                (unsigned char)last_code, msg);
++            fflush(stderr);
+ 			/* If sent using CODE_FILE_DATA, end marker will be CODE_ERROR_REMOTE which is not an error! */
+ 			if (last_code != CODE_FILE_DATA) {
+ 				fprintf(stdout, "\nReceived an error message from device: %s\n", msg);

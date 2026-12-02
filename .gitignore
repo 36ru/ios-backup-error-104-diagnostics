@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+dist/
+work/
+vendor/
+*.o
+*.so
+*.a
+
+# Downloaded source code
+libimobiledevice-*/
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.dsc
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Private diagnostic data
+*.log
+logs/
+backups/
+iphone*-backup*/
+iphone*-logs*/
+broken-files.txt
+*.plist
+*.db
+*.sqlite
+*.sqlite3
+
+# Local environment
+.env
+.env.*

@@ -1,0 +1,34 @@
+This project provides a diagnostic patch for libimobiledevice.
+
+Upstream project:
+https://github.com/libimobiledevice/libimobiledevice
+
+Upstream version: 1.3.0
+Tested Ubuntu package: 1.3.0-8.1build3
+
+The original source code remains under its respective copyright
+and license terms.
+
+The diagnostic modifications are distributed under the
+GNU Lesser General Public License, version 2.1 or later.
+
+SPDX-License-Identifier: LGPL-2.1-or-later
+
+This is an independent community project and is not affiliated
+with Apple or the libimobiledevice maintainers.
+
+Original idevicebackup2.c copyright:
+
+Copyright (c) 2010-2019 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2009-2010 Martin Szulecki, All Rights Reserved.
+
+Diagnostic modifications dated 2026-12-01:
+- Added source and destination path logging.
+- Added file transfer completion code logging.
+- Added remote error message logging.
+
+The original copyright notices must be preserved.
+
+Unless otherwise stated, the original scripts, tests and
+documentation in this repository are also licensed under
+LGPL-2.1-or-later.

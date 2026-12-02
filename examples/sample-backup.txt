@@ -1,0 +1,10 @@
+[FILE_BEGIN] source=/.b/6/Media/DCIM/100APPLE/IMG_0001.JPG destination=aa/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[FILE_END] source=/.b/6/Media/DCIM/100APPLE/IMG_0001.JPG destination=/backup/aa/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa code=0x00 last_code=0x0c
+
+[FILE_BEGIN] source=/.b/6/Media/DCIM/100APPLE/IMG_0002.MOV destination=bb/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+[FILE_END] source=/.b/6/Media/DCIM/100APPLE/IMG_0002.MOV destination=/backup/bb/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb code=0x0b last_code=0x0c
+[REMOTE_MESSAGE] source=/.b/6/Media/DCIM/100APPLE/IMG_0002.MOV destination=/backup/bb/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb last_code=0x0c message=Input/output error (5)
+
+[FILE_BEGIN] source=/.b/6/Media/PhotoData/CPL/storage/filecache/example/video.mov destination=cc/cccccccccccccccccccccccccccccccccccccccc
+[FILE_END] source=/.b/6/Media/PhotoData/CPL/storage/filecache/example/video.mov destination=/backup/cc/cccccccccccccccccccccccccccccccccccccccc code=0x0b last_code=0x0c
+[REMOTE_MESSAGE] source=/.b/6/Media/PhotoData/CPL/storage/filecache/example/video.mov destination=/backup/cc/cccccccccccccccccccccccccccccccccccccccc last_code=0x0c message=Input/output error (5)
